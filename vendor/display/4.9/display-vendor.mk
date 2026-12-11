@@ -7,6 +7,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_PACKAGES += \
     libhdr_tm \
+    libqrtr \
     libsdedrm \
     libsdm-color \
     libsdm-diag \
