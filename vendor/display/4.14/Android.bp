@@ -9,8 +9,17 @@ soong_namespace {
     ],
 }
 
+cc_defaults {
+    name: "qti_display_4_14_defaults",
+    enabled: select(soong_config_variable("qtidisplay", "target_disp_dir"), {
+        "4.14": true,
+        default: false,
+    }),
+}
+
 cc_prebuilt_library_shared {
     name: "libhdr_tm",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -56,6 +65,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqseed3",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -91,6 +101,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdedrm",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -132,6 +143,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdm-color",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -181,6 +193,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdm-colormgr-algo",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -220,6 +233,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdm-diag",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -264,6 +278,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdm-disp-vndapis",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -311,6 +326,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdmextension",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -353,6 +369,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libtinyxml2_1",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -388,6 +405,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdisplayqos",
+    defaults: ["qti_display_4_14_defaults"],
     owner: "qcom",
     strip: {
         none: true,

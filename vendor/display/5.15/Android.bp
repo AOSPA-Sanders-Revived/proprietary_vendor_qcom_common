@@ -10,8 +10,17 @@ soong_namespace {
     ],
 }
 
+cc_defaults {
+    name: "qti_display_5_15_defaults",
+    enabled: select(soong_config_variable("qtidisplay", "target_disp_dir"), {
+        "5.15": true,
+        default: false,
+    }),
+}
+
 cc_prebuilt_library_shared {
     name: "libbacklight-calib",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -38,6 +47,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libclstc_algorithm_adapter",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -68,6 +78,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libclstc_gcp_adapter",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -96,6 +107,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libclstc_tm",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -127,6 +139,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdigital-dimming",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -157,6 +170,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdisp-aba",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -183,6 +197,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdisplayqos",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -209,6 +224,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdisplayskuutils",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -238,6 +254,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdpps",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -274,6 +291,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libfeutils",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -300,6 +318,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libgame_enhance",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -331,6 +350,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libhdr_backlight_adapter",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -360,6 +380,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libhdr_tm",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -390,6 +411,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libintervmipc",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -416,6 +438,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libmemutils",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -443,6 +466,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libmm-hdcpmgr",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -470,6 +494,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqdcm-algo",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -500,6 +525,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqdcm-json-mode-parser",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -531,6 +557,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqdcm-mode-parser",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -562,6 +589,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqrtrclient",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -592,6 +620,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqseed3",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -616,6 +645,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "librcmask",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -641,6 +671,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdm-color",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -672,6 +703,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdm-colormgr-algo",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -698,6 +730,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdm-disp-vndapis",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -728,6 +761,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsdmextension",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -774,6 +808,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsnapdragoncolor-manager",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -808,6 +843,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsnapdragoncolor-qdcm",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -839,6 +875,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libstc-dimming",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -869,6 +906,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libtestutils",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -893,6 +931,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libtinyxml2_1",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -917,6 +956,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libvmfilexfer",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     strip: {
         none: true,
@@ -944,6 +984,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_binary {
     name: "feature_enabler_client",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     target: {
         android_arm64: {
@@ -979,6 +1020,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "vendor.display.color@1.0-service",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     target: {
         android_arm64: {
@@ -1022,6 +1064,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "ppd",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     target: {
         android_arm64: {
@@ -1053,6 +1096,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "qdcmss",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     target: {
         android_arm64: {
@@ -1083,6 +1127,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "ubwcconvert",
+    defaults: ["qti_display_5_15_defaults"],
     owner: "qcom",
     target: {
         android_arm64: {
